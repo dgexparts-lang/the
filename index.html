@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sanjeevani Library | A Space to Focus and Grow</title>
+  <meta name="description" content="The Sanjeevani Library — a peaceful, premium space designed for focus, learning and personal growth." />
+  <meta name="theme-color" content="#001426" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Sanjeevani Library | A Space to Focus and Grow" />
+  <meta property="og:description" content="A peaceful, premium space designed for focus, learning and personal growth." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="The Sanjeevani Library home">
+        <img src="image.png" alt="The Sanjeevani Library logo" draggable="false" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta-mobile"><a href="#membership" class="btn btn-primary">Join The Library</a></li>
+      </ul>
+
+      <a href="#membership" class="btn btn-primary nav-cta-desktop">Join The Library</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=2400&q=85"
+           alt="Luxurious modern library interior" fetchpriority="high" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <p class="eyebrow reveal">THE SANJEEVANI LIBRARY · TSL</p>
+      <h1 class="hero-title reveal" data-delay="100">WHERE FOCUS MEETS THE FUTURE.</h1>
+      <p class="hero-sub reveal" data-delay="200">
+        Discover a peaceful space designed for learning, productivity and personal growth.
+        Your journey towards a brighter future starts here.
+      </p>
+      <div class="hero-actions reveal" data-delay="300">
+        <a href="#facilities" class="btn btn-primary">Explore Our Library <span aria-hidden="true">→</span></a>
+        <a href="#contact" class="btn btn-ghost">Enquire for Membership</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span>Scroll</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="eyebrow reveal">ABOUT TSL</p>
+        <h2 class="section-title reveal" data-delay="80">More Than Just a Library.</h2>
+        <div class="hairline reveal" data-delay="140"></div>
+        <p class="lead reveal" data-delay="200">
+          The Sanjeevani Library is envisioned as a space where knowledge, focus and ambition come together.
+          A welcoming environment for individuals who value learning, consistency and personal growth.
+        </p>
+
+        <div class="stats">
+          <div class="stat reveal" data-delay="260"><span>Designed for</span><strong>Deep Focus</strong></div>
+          <div class="stat reveal" data-delay="320"><span>Built for</span><strong>Ambition</strong></div>
+          <div class="stat reveal" data-delay="380"><span>Centred on</span><strong>Learning</strong></div>
+        </div>
+      </div>
+
+      <div class="about-media reveal" data-delay="150">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=85"
+               alt="Library reading space" loading="lazy" />
+        </div>
+        <div class="monogram-badge">
+          <img src="assets/logo.png" alt="TSL monogram" draggable="false" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE TSL ============ -->
+  <section class="section why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">WHY CHOOSE TSL</p>
+        <h2 class="section-title reveal" data-delay="80">Built around what matters most.</h2>
+        <p class="section-sub reveal" data-delay="140">
+          Four quiet promises that shape every detail of The Sanjeevani Library.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
+          </div>
+          <h3>A Peaceful Learning Environment</h3>
+          <p>A calm, uncluttered atmosphere that helps you settle in and stay present with your work.</p>
+        </article>
+
+        <article class="why-card reveal" data-delay="100">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>A Dedicated Space for Focus</h3>
+          <p>Purpose-built for concentration — away from noise, distraction and interruption.</p>
+        </article>
+
+        <article class="why-card reveal" data-delay="200">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0z"/><path d="M5 18v2"/><path d="M19 18v2"/></svg>
+          </div>
+          <h3>A Comfortable Study Experience</h3>
+          <p>Thoughtful seating and considered ambience for long, productive sessions.</p>
+        </article>
+
+        <article class="why-card reveal" data-delay="300">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>A Community of Ambitious Learners</h3>
+          <p>Surround yourself with people who value discipline, consistency and growth.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FACILITIES ============ -->
+  <section class="section facilities" id="facilities">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">FACILITIES</p>
+        <h2 class="section-title reveal" data-delay="80">A space designed for deep work.</h2>
+        <p class="section-sub reveal" data-delay="140">
+          Editable demonstration content — every card below can be updated to reflect confirmed facilities.
+        </p>
+      </div>
+
+      <div class="facilities-grid" id="facilitiesGrid">
+        <!-- Facility cards injected by JS from CONFIG so they are easy to edit -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MEMBERSHIP ============ -->
+  <section class="section membership" id="membership">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow reveal">MEMBERSHIP</p>
+        <h2 class="section-title reveal" data-delay="80">Find Your Space. Build Your Future.</h2>
+        <p class="section-sub reveal" data-delay="140">
+          Choose the membership that suits your routine. All details below are editable placeholders for the library owner to confirm.
+        </p>
+      </div>
+
+      <div class="plans-grid" id="plansGrid">
+        <!-- Membership plans injected by JS from CONFIG -->
+      </div>
+
+      <p class="plans-note reveal">All plan names, prices, durations and benefits are editable placeholders.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">GALLERY</p>
+        <h2 class="section-title reveal" data-delay="80">Inside The Sanjeevani Library.</h2>
+        <p class="section-sub reveal" data-delay="140">
+          Temporary demonstration photography — replace with your library's actual photographs.
+        </p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Gallery items injected by JS from CONFIG -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow reveal">TESTIMONIALS</p>
+        <h2 class="section-title reveal" data-delay="80">Experiences That Inspire.</h2>
+      </div>
+
+      <div class="slider" id="testimonialSlider">
+        <div class="slider-track" id="sliderTrack">
+          <!-- Slides injected by JS from CONFIG -->
+        </div>
+        <div class="slider-controls">
+          <button id="prevSlide" aria-label="Previous testimonial">←</button>
+          <button id="nextSlide" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq">
+    <div class="container narrow">
+      <div class="section-head center">
+        <p class="eyebrow reveal">FAQ</p>
+        <h2 class="section-title reveal" data-delay="80">Questions, answered.</h2>
+      </div>
+
+      <div class="accordion" id="faqAccordion">
+        <!-- FAQ items injected by JS from CONFIG -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow reveal">CONTACT</p>
+        <h2 class="section-title reveal" data-delay="80">Your Next Chapter Starts Here.</h2>
+        <p class="section-sub reveal" data-delay="140">
+          Have a question about membership or the library? Send us an enquiry and we'll get back to you.
+        </p>
+
+        <ul class="contact-details reveal" data-delay="220">
+          <li><strong>Address</strong><span id="cAddress">[Library Address Placeholder]</span></li>
+          <li><strong>Phone</strong><span id="cPhone">[Contact Number Placeholder]</span></li>
+          <li><strong>WhatsApp</strong><span id="cWhatsApp">[WhatsApp Number Placeholder]</span></li>
+          <li><strong>Hours</strong><span id="cHours">[Opening Hours Placeholder]</span></li>
+        </ul>
+
+        <a class="btn btn-whatsapp reveal" data-delay="300" id="whatsappBtn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.2 2.8 1.2 2.8.8 3.3.8.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          Enquire on WhatsApp
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+          <small class="error" data-for="fullName"></small>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+            <small class="error" data-for="phone"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <small class="error" data-for="email"></small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="interest">Membership Interest</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select an option</option>
+            <option>Membership Plan 1</option>
+            <option>Membership Plan 2</option>
+            <option>Membership Plan 3</option>
+            <option>General Enquiry</option>
+          </select>
+          <small class="error" data-for="interest"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help" required></textarea>
+          <small class="error" data-for="message"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note">
+          This demonstration form validates input locally. Connect a backend or form service to receive submissions.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="The Sanjeevani Library logo" class="footer-logo" draggable="false" />
+        <p class="footer-name">THE SANJEEVANI LIBRARY</p>
+        <p class="footer-tag">A Space to Focus and Grow</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>[Library Address Placeholder]</li>
+          <li>[Contact Number Placeholder]</li>
+          <li>[Opening Hours Placeholder]</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul class="socials">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> The Sanjeevani Library. All rights reserved.</p>
+      <p>Website crafted by
+        <a href="https://daksh-digital-one.vercel.app/" target="_blank" rel="noopener">DAKSH DIGITAL</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImage" alt="Gallery image" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
